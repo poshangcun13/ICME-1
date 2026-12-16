@@ -1,0 +1,13 @@
+-r requirements.txt
+matplotlib>=3.7
+mne>=1.6
+openpyxl>=3.1
+wfdb>=4.1
+requests>=2.31
+torch>=2.2
+braindecode==1.2.0
+PyYAML>=6
+einops>=0.7
+safetensors>=0.4
+timm>=1
+transformers>=4.46,<5

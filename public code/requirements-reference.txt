@@ -1,0 +1,6 @@
+# CPU reference versions for the matched logistic analysis and frozen-score audit.
+-r requirements.txt
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2

@@ -1,0 +1,58 @@
+{
+  "steegformer": {
+    "repository": "https://github.com/LiuyinYang1101/STEEGFormer",
+    "commit": "542ee17918c3c2c36ba1d4ea02bedff5eb149370",
+    "checkpoint": {
+      "model": "steegformer",
+      "file": "checkpoint-300.pth",
+      "sha256": "98d2848abdaea7a143d399c07f67f8782e07dd66e7c309ddb058c7158a8a8b02",
+      "release_sha256": "98d2848abdaea7a143d399c07f67f8782e07dd66e7c309ddb058c7158a8a8b02",
+      "bytes": 393972208,
+      "url": "https://github.com/LiuyinYang1101/STEEGFormer/releases/download/ST-EEGFormer-small/checkpoint-300.pth"
+    }
+  },
+  "brainpro": {
+    "repository": "https://github.com/yi-ding-cs/BrainPro",
+    "commit": "776d73efa7718c2bd6675581dbcbb7f04870596d",
+    "checkpoint": {
+      "model": "brainpro",
+      "file": "brainpro-base.pth",
+      "sha256": "441c0325b6d47268add48fcb3e787035ebe4566ad68b25ca21a514373c09a730",
+      "release_sha256": "441c0325b6d47268add48fcb3e787035ebe4566ad68b25ca21a514373c09a730",
+      "bytes": 224068414,
+      "url": "https://huggingface.co/dycs/BrainPro-V1/resolve/660a9c690f986526691d092cd7b8dae690952d05/brainpro-base.pth"
+    }
+  },
+  "leaf": {
+    "repository": "https://github.com/Jiang-Muyun/LEAF",
+    "commit": "1e03d69a4a43fd1b17a4fdaf3bddc34d4d4c3f4a",
+    "checkpoint": {
+      "model": "leaf",
+      "file": "leaf-v1.0-pretrain.ckpt",
+      "sha256": "bd5c29ddc047d0765fe72cbd4ee5e95b2bba37dd8632c2bfd31185fc010163ee",
+      "release_sha256": "bd5c29ddc047d0765fe72cbd4ee5e95b2bba37dd8632c2bfd31185fc010163ee",
+      "bytes": 81048037,
+      "url": "https://github.com/Jiang-Muyun/LEAF/releases/download/v1.0/leaf-v1.0-pretrain.ckpt"
+    }
+  },
+  "tfm": {
+    "repository": "https://github.com/Jathurshan0330/TFM-Tokenizer",
+    "commit": "2d6da482b16dabbb2ebec808fa9f505fc6f367c4",
+    "bundled_weights": {
+      "pretrained_weigths/multiple_dataset_settings/Pretrained_tfm_tokenizer_2x2x8/tfm_tokenizer_last.pth": "f7929eed0f8275d08a7e18743fdd188c7ba5b4722151333b4d386ca05b84d6d9",
+      "pretrained_weigths/multiple_dataset_settings/MTP_Pretrained_tfm_encoder_64x4/tfm_encoder_mtp_last.pth": "738d56a2021dd363c9d21c4804c441b486b28e33f73883dcf49623f9db8ad973"
+    }
+  },
+  "codebrain": {
+    "repository": "https://github.com/jingyingma01/CodeBrain",
+    "commit": "22d350caf68246d2fda4f630ef837420db3fb130",
+    "checkpoint": {
+      "model": "codebrain",
+      "file": "CodeBrain.pth",
+      "sha256": "d9714b8732c9883a04d022ee66254cd578ae1fa27f5458e6ab7f1aa96e9a7352",
+      "release_sha256": "d9714b8732c9883a04d022ee66254cd578ae1fa27f5458e6ab7f1aa96e9a7352",
+      "bytes": 60901006,
+      "url": "https://huggingface.co/YjMajy/CodeBrain/resolve/bef08d2fdb1759685371cc635aad21ce59163689/CodeBrain.pth"
+    }
+  }
+}
